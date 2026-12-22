@@ -15,3 +15,26 @@
 | [Claude Code 101](https://academy.claude.com/courses/claude-code-101) | [English](notes/en.md#claude-code-101) - [Uzbek](notes/uz.md#claude-code-101) | [PDF](certificates/claude-code-101.pdf) |
 | [Introduction to Claude Cowork](https://academy.claude.com/courses/introduction-to-claude-cowork) | [English](notes/en.md#introduction-to-claude-cowork) - [Uzbek](notes/uz.md#introduction-to-claude-cowork) | [PDF](certificates/claude-cowork.pdf) |
 | [Introduction to Claude Tag](https://academy.claude.com/courses/introduction-to-claude-tag) | [English](notes/en.md#introduction-to-claude-tag) - [Uzbek](notes/uz.md#introduction-to-claude-tag) | Pending daily quiz limit reset |
+| [Claude Platform 101](https://academy.claude.com/courses/claude-platform-101) | [English](notes/en.md#claude-platform-101) - [Uzbek](notes/uz.md#claude-platform-101) | Pending daily quiz limit reset |
+
+### Cowork certificate
+
+[![Claude Cowork certificate](certificates/claude-cowork.png)](certificates/claude-cowork.pdf)
+
+[PDF](certificates/claude-cowork.pdf) - [Verify](https://academy.claude.com/verify/2a13ed2fe866b665dd110d7caff06320)
+
+### Pending certificates
+
+- Claude Tag and Claude Platform 101 notes are ready.
+- Their quizzes are currently blocked by the Academy's limit of three completion badges per day. The site says they reopen tomorrow.
+
+## Next: Learn the products
+
+- [Claude Code in action](https://academy.claude.com/courses/claude-code-in-action)
+- [Build an MCP server](https://academy.claude.com/courses/build-an-mcp-server)
+- [Introduction to Model Context Protocol](https://academy.claude.com/courses/introduction-to-model-context-protocol)
+- [Model Context Protocol: Advanced topics](https://academy.claude.com/courses/model-context-protocol-advanced-topics)
+- [Introduction to subagents](https://academy.claude.com/courses/introduction-to-subagents)
+- [Introduction to agent skills](https://academy.claude.com/courses/introduction-to-agent-skills)
+- [The AI-native SDLC playbook](https://academy.claude.com/courses/ai-native-sdlc-playbook)
+- [Deploying Claude Enterprise with confidence](https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence)

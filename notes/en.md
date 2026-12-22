@@ -537,3 +537,100 @@
 - Turn missing habits into visible instructions and check them over time.
 
 **Original prompt:** Every Monday at 9am, summarize open blockers from this channel with owners and source links. Escalate conflicting deadlines instead of guessing.
+
+## Claude Platform 101
+
+[Course](https://academy.claude.com/courses/claude-platform-101)
+
+### 1. Platform overview
+
+[Lesson](https://academy.claude.com/courses/claude-platform-101/what-is-the-claude-platform)
+
+- Build with primitives, scale with infrastructure, and operate with controls
+- The platform includes API, SDKs, CLI, and Console.
+
+### 2. First API call
+
+[Lesson](https://academy.claude.com/courses/claude-platform-101/your-first-api-call)
+
+- Send model, max_tokens, and messages to messages.create
+- Keep API keys on the backend in ignored environment files.
+
+### 3. Model choice
+
+[Lesson](https://academy.claude.com/courses/claude-platform-101/choosing-the-right-model)
+
+- Compare quality, latency, and cost on your actual task
+- Use a capable baseline and evaluate cheaper alternatives.
+
+### 4. Agent loop
+
+[Lesson](https://academy.claude.com/courses/claude-platform-101/the-agent-loop-explained)
+
+- Send tools, execute requested client tools, return tool_result, and repeat while stop_reason is tool_use
+- Handle other stop reasons explicitly.
+
+### 5. Tool use
+
+[Lesson](https://academy.claude.com/courses/claude-platform-101/what-is-tool-use)
+
+- Define name, specific description, and JSON input schema
+- The application executes client tools and validates input.
+
+### 6. Thinking
+
+[Lesson](https://academy.claude.com/courses/claude-platform-101/what-is-thinking)
+
+- Allocate more reasoning effort to complex logic and debugging
+- Measure its cost and latency; avoid unnecessary effort for simple extraction.
+
+### 7. Built-in tools
+
+[Lesson](https://academy.claude.com/courses/claude-platform-101/built-in-tools)
+
+- Server tools such as web search, web fetch, and code execution run on provider infrastructure
+- Inspect the returned content blocks.
+
+### 8. Skills
+
+[Lesson](https://academy.claude.com/courses/claude-platform-101/skills)
+
+- Upload reusable procedures and reference them in requests
+- Skills define how work is done; tools provide data and actions.
+
+### 9. MCP
+
+[Lesson](https://academy.claude.com/courses/claude-platform-101/mcp)
+
+- Connect external tool servers through a standard protocol
+- Scope tool access and protect authentication tokens.
+
+### 10. Context management
+
+[Lesson](https://academy.claude.com/courses/claude-platform-101/context-management)
+
+- Load information just in time, summarize long histories, cache stable prefixes, and persist durable knowledge
+- Caching reduces repeated processing, not the amount of visible context.
+
+### 11. Managed agents
+
+[Lesson](https://academy.claude.com/courses/claude-platform-101/what-are-managed-agents)
+
+- Hosted agent loops run in configured environments
+- Observe actions and evaluate deliverables against a rubric.
+
+### 12. First managed agent
+
+[Lesson](https://academy.claude.com/courses/claude-platform-101/building-your-first-managed-agent)
+
+- Understand four primitives: agent, environment, session, events
+- Start a session and consume its event stream.
+
+### 13. Build with Claude Code
+
+[Lesson](https://academy.claude.com/courses/claude-platform-101/building-with-claude-code)
+
+- Name the file, implementation pattern, and expected end state
+- Let the agent implement the integration, then inspect the diff and execution evidence.
+
+**Original prompt:** Implement a backend ticket classifier. Validate the input, keep credentials server-side, handle API errors, and evaluate accuracy on labeled examples.

@@ -535,3 +535,100 @@
 - Yetishmayotgan odatlarni ko'rinadigan ko'rsatmaga aylantirib, vaqti-vaqti bilan tekshiring.
 
 **Original prompt:** Har dushanba 9:00 da kanal to'siqlarini mas'ul va manba havolasi bilan yig'. Ziddiyatli muddatni taxmin qilmay insonga qaytar.
+
+## Claude Platform 101
+
+[Course](https://academy.claude.com/courses/claude-platform-101)
+
+### 1. Platform overview
+
+[Lesson](https://academy.claude.com/courses/claude-platform-101/what-is-the-claude-platform)
+
+- Primitive bilan quring, infratuzilma bilan kengaytiring, nazorat bilan boshqaring
+- Platforma API, SDK, CLI va Consoleni qamraydi.
+
+### 2. First API call
+
+[Lesson](https://academy.claude.com/courses/claude-platform-101/your-first-api-call)
+
+- messages.create ga model, max_tokens va messages bering
+- API kalitni backendda, gitga kirmaydigan environment faylda saqlang.
+
+### 3. Model choice
+
+[Lesson](https://academy.claude.com/courses/claude-platform-101/choosing-the-right-model)
+
+- Haqiqiy vazifada sifat, tezlik va narxni solishtiring
+- Kuchli modelni mezon qilib, arzonroq variantni baholang.
+
+### 4. Agent loop
+
+[Lesson](https://academy.claude.com/courses/claude-platform-101/the-agent-loop-explained)
+
+- Toollarni yuboring, so'ralgan client toolni bajaring, tool_result qaytaring va stop_reason tool_use bo'lsa takrorlang
+- Boshqa to'xtash sabablarini aniq ishlang.
+
+### 5. Tool use
+
+[Lesson](https://academy.claude.com/courses/claude-platform-101/what-is-tool-use)
+
+- Nom, aniq tavsif va JSON input schema yozing
+- Client toolni ilova bajaradi va inputni tekshiradi.
+
+### 6. Thinking
+
+[Lesson](https://academy.claude.com/courses/claude-platform-101/what-is-thinking)
+
+- Murakkab mantiq va debugga ko'proq fikrlash ajrating
+- Narx va kechikishni o'lchang; oddiy extractionga ortiqcha effort bermang.
+
+### 7. Built-in tools
+
+[Lesson](https://academy.claude.com/courses/claude-platform-101/built-in-tools)
+
+- Web search, web fetch va code execution kabi server toollari provider infratuzilmasida ishlaydi
+- Qaytgan content blocklarni tekshiring.
+
+### 8. Skills
+
+[Lesson](https://academy.claude.com/courses/claude-platform-101/skills)
+
+- Qayta ishlatiladigan jarayonni yuklab so'rovda ulang
+- Skill bajarish usulini, tool esa ma'lumot va amalni beradi.
+
+### 9. MCP
+
+[Lesson](https://academy.claude.com/courses/claude-platform-101/mcp)
+
+- Tashqi tool serverlarini umumiy protokol bilan ulang
+- Tool ruxsatini chegaralang va tokenlarni himoyalang.
+
+### 10. Context management
+
+[Lesson](https://academy.claude.com/courses/claude-platform-101/context-management)
+
+- Ma'lumotni kerak paytda yuklang, uzun tarixni qisqartiring, o'zgarmas prefiksni cache qiling va doimiy bilimni saqlang
+- Cache qayta ishlash narxini kamaytiradi, ko'rinadigan kontekstni emas.
+
+### 11. Managed agents
+
+[Lesson](https://academy.claude.com/courses/claude-platform-101/what-are-managed-agents)
+
+- Hosted agent sikli sozlangan muhitda ishlaydi
+- Amallarni kuzating va natijani mezon bilan baholang.
+
+### 12. First managed agent
+
+[Lesson](https://academy.claude.com/courses/claude-platform-101/building-your-first-managed-agent)
+
+- To'rt tushuncha: agent, environment, session, events
+- Sessiyani boshlang va hodisalar oqimini o'qing.
+
+### 13. Build with Claude Code
+
+[Lesson](https://academy.claude.com/courses/claude-platform-101/building-with-claude-code)
+
+- Fayl, bajarish patterni va kutilgan natijani yozing
+- Agent integratsiyani bajargach, diff va ishga tushirish dalilini tekshiring.
+
+**Original prompt:** Backend ticket classifier yarat. Inputni tekshir, kalitni serverda saqla, API xatolarini ishla va belgilangan misollarda aniqlikni bahola.
