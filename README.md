@@ -13,3 +13,4 @@
 | --- | --- | --- |
 | [Claude 101](https://academy.claude.com/courses/claude-101) | [English](notes/en.md#claude-101) - [Uzbek](notes/uz.md#claude-101) | [PDF](certificates/claude-101.pdf) |
 | [Claude Code 101](https://academy.claude.com/courses/claude-code-101) | [English](notes/en.md#claude-code-101) - [Uzbek](notes/uz.md#claude-code-101) | [PDF](certificates/claude-code-101.pdf) |
+| [Introduction to Claude Cowork](https://academy.claude.com/courses/introduction-to-claude-cowork) | [English](notes/en.md#introduction-to-claude-cowork) - [Uzbek](notes/uz.md#introduction-to-claude-cowork) | [PDF](certificates/claude-cowork.pdf) |

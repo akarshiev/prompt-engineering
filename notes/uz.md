@@ -351,3 +351,104 @@
 - Debug prompt: "Berilgan input bilan xatoni qayta hosil qil. Sababni top, eng kichik asosli tuzatishni qil, regression tekshiruvini bajar va dalilni ko'rsat."
 - Review prompt: "Diffni qabul mezonlariga solishtir. Faqat amaliy topilmalarni fayl, ta'sir va qayta tekshirish qadamlari bilan yoz. Fayllarni o'zgartirma."
 - Eval prompt: "Javoblarni aniqlik, to'liqlik va format bo'yicha solishtir. Har bahoga dalil ber va tekshirib bo'lmaydigan mezonni belgila."
+
+## Introduction to Claude Cowork
+
+[Course](https://academy.claude.com/courses/introduction-to-claude-cowork)
+
+### 1. What is Claude Cowork
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-cowork/what-is-cowork)
+
+- Fayl va ilovalardagi ko'p bosqichli natijani topshiring
+- Reja va yakuniy ishni tekshiring.
+
+### 2. Setting up Claude Cowork
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-cowork/getting-set-up)
+
+- Kerakli inputlar bor eng kichik papkani tanlang
+- Papkaga kirish o'qish va yozishni qamraydi; faqat kerakli connectorlarni yoqing.
+
+### 3. What Cowork can do
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-cowork/scheduled-tasks)
+
+- Mos vazifalar: ko'p bosqichli, faylga asoslangan va bir nechta tooldagi ish
+- Faqat connectorli jadval masofada ishlaydi; lokal fayl uchun desktop ochiq bo'lishi kerak.
+
+### 4. Your first task
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-cowork/the-task-loop)
+
+- Natija, input, auditoriya va formatni yozing
+- Aniqlashtirishga javob bering va ish davomida yo'naltiring.
+
+### 5. Better results
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-cowork/research-analysis-at-scale)
+
+- Takroriy ehtiyojga qarab global ko'rsatma, project, skill va pluginlarni qo'shib boring.
+
+### 6. Standing context
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-cowork/giving-cowork-context)
+
+- Global ko'rsatmalar shaxsiy ish usulini beradi
+- Project kontekstni muayyan ish doirasida saqlaydi.
+
+### 7. Skills
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-cowork/file-document-tasks)
+
+- Qayta ishlatiladigan playbook SKILL.md, asset, reference va scriptlarni birlashtiradi
+- Haqiqiy takroriy jarayonni yozing.
+
+### 8. Plugins
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-cowork/plugins-cowork-as-a-specialist)
+
+- Skill, connector va subagentlarni butun jarayon yoki jamoa toolkiti sifatida birlashtiring.
+
+### 9. Claude in Chrome
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-cowork/claude-in-chrome)
+
+- Xizmatda connector bo'lmasa brauzerdan foydalaning
+- Yig'ilgan kontekstni yakuniy natijaga qo'shing.
+
+### 10. Microsoft 365
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-cowork/claude-for-microsoft-365)
+
+- Ochiq Word, Excel, PowerPoint va Outlook ishini yon panelda tahrirlang
+- Cowork ko'p manbali natijaga mos.
+
+### 11. Working safely
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-cowork/permissions-usage-choosing-your-model)
+
+- Chegaralangan papka ishlating, muhim inputdan backup oling va nusxada sinang
+- O'chirishga oid topshiriqni aniq yozing.
+
+### 12. Validating skills
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-cowork/validating-skills-for-plugins)
+
+- Skill bilan va skillsiz haqiqiy so'rovlarni solishtiring
+- Ulashishdan oldin foyda va chekka holatlarni tekshiring.
+
+### 13. Sharing with your team
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-cowork/share-what-you-build-with-your-team)
+
+- Tashkilot marketplace orqali tarqating
+- Admin pluginni ixtiyoriy, standart o'rnatilgan yoki majburiy qilishi mumkin.
+
+### 14. Next steps
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-cowork/troubleshooting-next-steps)
+
+- Bitta takroriy natijadan boshlang, ko'rsatmalarini yaxshilang va tekshirilgan jarayonni ulashing.
+
+**Original prompt:** Shu papkadan bir sahifali haftalik brief tuz. Qaror, to'siq, mas'ul va manbani yoz. Yetishmayotgan inputni draftdan oldin so'ra.

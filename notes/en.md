@@ -353,3 +353,104 @@
 - Original debugging prompt: "Reproduce this failure using the provided input. Identify the cause, make the smallest justified fix, run the regression check, and report the evidence."
 - Original review prompt: "Review this diff against the acceptance criteria. Report only actionable findings with file references, impact, and reproduction steps. Do not modify files."
 - Original evaluation prompt: "Compare these outputs on accuracy, completeness, and format. Quote the evidence for each rating and mark any criterion that cannot be verified."
+
+## Introduction to Claude Cowork
+
+[Course](https://academy.claude.com/courses/introduction-to-claude-cowork)
+
+### 1. What is Claude Cowork
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-cowork/what-is-cowork)
+
+- Delegate complete multistep outcomes across files and apps
+- Review the plan and finished deliverable.
+
+### 2. Setting up Claude Cowork
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-cowork/getting-set-up)
+
+- Choose the smallest working folder with the required inputs
+- Folder access includes reading and writing; enable only relevant connectors.
+
+### 3. What Cowork can do
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-cowork/scheduled-tasks)
+
+- Best fits: multistep, file-based, and multi-tool work
+- Connector-only schedules run remotely; local files require an available desktop app.
+
+### 4. Your first task
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-cowork/the-task-loop)
+
+- Name deliverable, inputs, audience, and format
+- Answer clarifications and redirect while work is in progress.
+
+### 5. Better results
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-cowork/research-analysis-at-scale)
+
+- Build up global instructions, projects, skills, and plugins as recurring needs appear.
+
+### 6. Standing context
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-cowork/giving-cowork-context)
+
+- Global instructions cover personal working preferences
+- Projects scope context to a workstream.
+
+### 7. Skills
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-cowork/file-document-tasks)
+
+- A reusable playbook can combine SKILL.md, assets, references, and scripts
+- Encode a real recurring process.
+
+### 8. Plugins
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-cowork/plugins-cowork-as-a-specialist)
+
+- Bundle skills, connectors, and subagents around an end-to-end process or a team toolkit.
+
+### 9. Claude in Chrome
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-cowork/claude-in-chrome)
+
+- Use browser interaction when a service lacks a connector
+- Bring gathered context back into the deliverable.
+
+### 10. Microsoft 365
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-cowork/claude-for-microsoft-365)
+
+- Use document sidebars to refine open Word, Excel, PowerPoint, and Outlook work
+- Cowork handles deliverables spanning many sources.
+
+### 11. Working safely
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-cowork/permissions-usage-choosing-your-model)
+
+- Use a scoped folder, back up irreplaceable inputs, and test workflows on copies
+- Make destructive instructions unambiguous.
+
+### 12. Validating skills
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-cowork/validating-skills-for-plugins)
+
+- Evaluate realistic requests with and without the skill
+- Compare usefulness and test edge cases before sharing.
+
+### 13. Sharing with your team
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-cowork/share-what-you-build-with-your-team)
+
+- Distribute through the organization marketplace
+- Admins can make a plugin optional, installed by default, or required.
+
+### 14. Next steps
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-cowork/troubleshooting-next-steps)
+
+- Start with one recurring deliverable, improve its instructions, then share a validated workflow.
+
+**Original prompt:** Create a one-page weekly brief from this folder. List decisions, blockers, owners, and source files. Ask about missing inputs before drafting.
