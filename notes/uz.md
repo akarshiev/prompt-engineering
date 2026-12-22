@@ -452,3 +452,86 @@
 - Bitta takroriy natijadan boshlang, ko'rsatmalarini yaxshilang va tekshirilgan jarayonni ulashing.
 
 **Original prompt:** Shu papkadan bir sahifali haftalik brief tuz. Qaror, to'siq, mas'ul va manbani yoz. Yetishmayotgan inputni draftdan oldin so'ra.
+
+## Introduction to Claude Tag
+
+[Course](https://academy.claude.com/courses/introduction-to-claude-tag)
+
+### 1. Tag Claude
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-tag/tag-claude-and-see-what-happens)
+
+- Slackda Claudeni tag qiling; u kanal kontekstini o'qib threadda javob beradi
+- Ulangan toollar matndan tashqari amallarni beradi.
+
+### 2. Direct messages
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-tag/claude-in-a-dm)
+
+- DM shaxsiy hisob va connectorlar bilan ishlaydi
+- Shaxsiy draft va rutinlarni shu yerda saqlang.
+
+### 3. Public channels
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-tag/claude-in-a-public-channel)
+
+- Jamoa tuzatishi va davom ettirishi mumkin bo'lgan ishni public kanalda qiling
+- Claude kanal ulanishlaridan o'z hisobi bilan foydalanadi.
+
+### 4. Private channels
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-tag/claude-in-a-private-channel)
+
+- Private kanal tool va xotirasi a'zolik chegarasida qoladi
+- Maxfiy qayd workspace xotirasiga aylanmaydi.
+
+### 5. Choose the right place
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-tag/pick-the-right-place-for-the-work)
+
+- Auditoriya va ma'lumot maxfiyligiga qarab tanlang
+- Bir nechta joy mos bo'lsa public ishni afzal ko'ring.
+
+### 6. Memory and instructions
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-tag/refine-claudes-learning-through-feedback)
+
+- Tuzatishni xotiraga saqlang; har threadga tegishli qoida uchun kanal ko'rsatmasini tahrirlang
+- Ziddiyatda ko'rsatma ustun.
+
+### 7. Proactivity
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-tag/proactivity-let-claude-reply-without-being-tagged)
+
+- Kanalni bitta ishga yo'naltiring
+- Qaysi xabarga tagsiz javob berish va qaysilariga aralashmaslikni yozing.
+
+### 8. Routines
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-tag/put-recurring-work-on-a-schedule)
+
+- Manba, tekshiruv, natija, kun va vaqtni yozing
+- Birinchi natijani tuzatib, keyingi ishga ham qo'llang.
+
+### 9. Good requests
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-tag/write-a-request-claude-can-work-with)
+
+- Natija va uning maqsadini yozing
+- Inputlar ochiqligini tekshiring va natijani baholash mezonini belgilang.
+
+### 10. Ongoing ownership
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-tag/expand-what-claude-owns)
+
+- Ulanish, tuzatish, proaktiv javob va rutinlarni birlashtiring
+- Doimiy maqsad va insonga qaytariladigan qarorlarni yozing.
+
+### 11. Team habits
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-tag/review-your-teams-habits)
+
+- Bitta kanalni jamoa bilan baholang
+- Yetishmayotgan odatlarni ko'rinadigan ko'rsatmaga aylantirib, vaqti-vaqti bilan tekshiring.
+
+**Original prompt:** Har dushanba 9:00 da kanal to'siqlarini mas'ul va manba havolasi bilan yig'. Ziddiyatli muddatni taxmin qilmay insonga qaytar.

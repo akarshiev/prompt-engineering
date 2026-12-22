@@ -454,3 +454,86 @@
 - Start with one recurring deliverable, improve its instructions, then share a validated workflow.
 
 **Original prompt:** Create a one-page weekly brief from this folder. List decisions, blockers, owners, and source files. Ask about missing inputs before drafting.
+
+## Introduction to Claude Tag
+
+[Course](https://academy.claude.com/courses/introduction-to-claude-tag)
+
+### 1. Tag Claude
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-tag/tag-claude-and-see-what-happens)
+
+- Mention Claude in Slack; it reads channel context and replies in a thread
+- Connected tools allow actions beyond text.
+
+### 2. Direct messages
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-tag/claude-in-a-dm)
+
+- DMs use your account and connectors for personal work
+- Keep private drafts and personal routines here.
+
+### 3. Public channels
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-tag/claude-in-a-public-channel)
+
+- Use public channels for shared work that teammates can correct and continue
+- Claude uses channel connections under its own account.
+
+### 4. Private channels
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-tag/claude-in-a-private-channel)
+
+- Private channel tools and memories stay inside the membership boundary
+- Confidential notes do not become workspace memory.
+
+### 5. Choose the right place
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-tag/pick-the-right-place-for-the-work)
+
+- Choose by audience and data sensitivity
+- Prefer public work when multiple locations are appropriate.
+
+### 6. Memory and instructions
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-tag/refine-claudes-learning-through-feedback)
+
+- Save corrections as memory; edit channel instructions for rules that apply to every thread
+- Instructions take precedence over conflicting notes.
+
+### 7. Proactivity
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-tag/proactivity-let-claude-reply-without-being-tagged)
+
+- Keep channels focused
+- Define which messages deserve an untagged response and which should be ignored.
+
+### 8. Routines
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-tag/put-recurring-work-on-a-schedule)
+
+- Specify sources, checks, output, day, and time
+- Refine the first result and apply the correction to future runs.
+
+### 9. Good requests
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-tag/write-a-request-claude-can-work-with)
+
+- State the outcome and why it matters
+- Confirm inputs are accessible and define how the result will be checked.
+
+### 10. Ongoing ownership
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-tag/expand-what-claude-owns)
+
+- Combine connections, corrections, proactive replies, and routines
+- State the ongoing goal and escalation boundaries.
+
+### 11. Team habits
+
+[Lesson](https://academy.claude.com/courses/introduction-to-claude-tag/review-your-teams-habits)
+
+- Review one channel together
+- Turn missing habits into visible instructions and check them over time.
+
+**Original prompt:** Every Monday at 9am, summarize open blockers from this channel with owners and source links. Escalate conflicting deadlines instead of guessing.
